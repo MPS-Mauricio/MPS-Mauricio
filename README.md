@@ -1,0 +1,62 @@
+# Maurício Paiva da Silva
+## Sobre mim
+
+Sou Matemático pelo [IFPR - Campus Campo Largo](https://campolargo.ifpr.edu.br). Sou estudante de Análise e Desenvolvimento de Sistemas [UNINTER](https://www.uninter.com/) Participei do Programa Institucional de Bolsas de Iniciação Científica (PIBIC), onde desenvolvi projetos de pesquisa voltados à Educação Inclusiva. Fui estagiário da Direção de Ensino Pesquisa e Extensão (DIEPEX) no IFPR - Campus Campo Largo. Também participo do GPTEM - Grupo de Pesquisa sobre Tecnologias na Educação Matemática (UTFPR), como pesquisador, tendo como linha de pesquisa: Tecnologias Digitais na Educação Matemática.
+
+---
+
+# Tecnologias
+## Sistemas Operacionais
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux" width="30" height="30" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" alt="Windows11" width="30" height="30"/>
+
+## Linguagens de Programação
+
+<div style="display: inline_block"><br>
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" width="30" height="30" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" alt="Cpp" width="30" height="30" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" alt="Rust" width="30" height="30" />
+
+</div>
+
+## Demais tecnologias
+<div style="display: inline_block"><br>
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" width="30" height="30" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/neovim/neovim-original.svg" alt="NeoVim" width="30" height="30" />
+</div>
+
+---
+
+## Projetos
+
+### [MCEpy](https://github.com/LABinCampoLargo/MCEpy)
+
+Protótipo de _feature_ voltada a apresentação de gráficos do funcionamento da corrente alternada, para ensino de Números Complexos com aplicação em Física (elétrica).
+
+### [Quiz da Matemática](https://github.com/MauricioPaivadaSilva/Quiz-da-Matematica)
+
+Jogo desenvolvido como parte avaliativa do componente curricular de Introdução a Programação II, com possibilidade de uso geral na matemática.
+
+---
+
+## Interesses
+
+* Desenvolvimento de software
+* Matemática
+* Tecnologias digitais em educação matemática
+
+---
+
+<div align="center">
+<div>
+  <a href="https://github.com/MPS-Mauricio">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=MPS-Mauricio&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MPS-Mauricio&layout=compact&langs_count=16&theme=dark"/>
+</div>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MPS-Mauricio/MPS-Mauricio/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MPS-Mauricio/MPS-Mauricio/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/MPS-Mauricio/MPS-Mauricio/output/github-contribution-grid-snake.svg">
+</picture>
+
+</div>
